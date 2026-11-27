@@ -78,7 +78,11 @@ def verify_login(username, password):
             return True
 
     # Support the original demo accounts stored in Streamlit secrets.
-    users = st.secrets.get("users", {})
+    try:
+        users = st.secrets.get("users", {})
+    except st.errors.StreamlitSecretNotFoundError:
+        users = {}
+
     legacy = users.get(username)
     if legacy:
         actual, _ = hash_password(password, bytes.fromhex(legacy["salt"]))
@@ -106,7 +110,12 @@ def register_user(name, email, username, password, confirm, role, invite_code):
         return False, "Passwords do not match."
 
     if role == "Admin":
-        expected = st.secrets.get("auth", {}).get("admin_invite_code", "")
+        try:
+            expected = st.secrets.get("auth", {}).get("admin_invite_code", "")
+        except st.errors.StreamlitSecretNotFoundError:
+            expected = ""
+
+        expected = expected or os.getenv("EDUPRO_ADMIN_INVITE_CODE", "")
         if not expected or not hmac.compare_digest(invite_code, expected):
             return False, "Invalid Admin invitation code."
 
