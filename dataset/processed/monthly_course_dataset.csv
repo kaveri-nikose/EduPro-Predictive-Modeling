@@ -1,0 +1,721 @@
+CourseID,Month,EnrollmentCount,TotalRevenue,DistinctUsers,CourseName,CourseCategory,CourseType,CourseLevel,CoursePrice,CourseDuration,CourseRating,PriceBand,DurationNumeric,DurationBucket,CourseRatingTier,CourseLevelEncoded
+CR00001,2025-01,18,8501.039999999999,18,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-02,11,5195.08,11,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-03,8,3778.24,8,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-04,14,6611.92,14,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-05,17,8028.759999999999,17,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-06,11,5195.08,11,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-07,12,5667.36,12,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-08,12,5667.36,12,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-09,23,10862.439999999999,23,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-10,13,6139.639999999999,13,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-11,13,6139.639999999999,13,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00001,2025-12,12,5667.36,12,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Medium,11.0,Long,Excellent,1
+CR00002,2025-01,11,0.0,11,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-02,10,0.0,10,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-03,15,0.0,15,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-04,20,0.0,20,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-05,17,0.0,17,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-06,12,0.0,12,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-07,9,0.0,9,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-08,17,0.0,17,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-09,5,0.0,5,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-10,9,0.0,9,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-11,11,0.0,11,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00002,2025-12,13,0.0,13,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Free_or_zero,37.7,Very_Long,Average,2
+CR00003,2025-01,12,0.0,12,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-02,10,0.0,10,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-03,10,0.0,10,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-04,14,0.0,14,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-05,13,0.0,13,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-06,16,0.0,16,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-07,17,0.0,17,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-08,16,0.0,16,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-09,14,0.0,14,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-10,15,0.0,15,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-11,23,0.0,23,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00003,2025-12,13,0.0,13,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Free_or_zero,19.53,Long,Good,1
+CR00004,2025-01,20,0.0,20,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-02,12,0.0,12,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-03,10,0.0,10,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-04,7,0.0,7,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-05,11,0.0,11,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-06,11,0.0,11,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-07,21,0.0,21,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-08,9,0.0,9,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-09,15,0.0,15,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-10,13,0.0,13,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-11,15,0.0,15,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00004,2025-12,10,0.0,10,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Free_or_zero,45.13,Very_Long,Average,1
+CR00005,2025-01,11,0.0,11,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-02,15,0.0,15,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-03,20,0.0,20,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-04,10,0.0,10,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-05,18,0.0,18,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-06,16,0.0,16,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-07,14,0.0,14,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-08,11,0.0,11,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-09,14,0.0,14,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-10,13,0.0,13,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-11,11,0.0,11,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00005,2025-12,13,0.0,13,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Free_or_zero,28.68,Very_Long,Low,1
+CR00006,2025-01,11,3040.07,11,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-02,14,3869.1800000000003,14,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-03,16,4421.92,16,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-04,13,3592.81,13,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-05,17,4698.29,17,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-06,13,3592.81,13,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-07,8,2210.96,8,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-08,15,4145.55,15,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-09,10,2763.7,10,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-10,13,3592.81,13,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-11,14,3869.1800000000003,14,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00006,2025-12,12,3316.44,12,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Medium,48.84,Very_Long,Average,0
+CR00007,2025-01,10,0.0,10,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-02,6,0.0,6,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-03,11,0.0,11,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-04,20,0.0,20,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-05,11,0.0,11,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-06,20,0.0,20,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-07,18,0.0,18,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-08,13,0.0,13,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-09,20,0.0,20,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-10,18,0.0,18,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-11,12,0.0,12,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00007,2025-12,19,0.0,19,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Free_or_zero,48.68,Very_Long,Average,0
+CR00008,2025-01,6,0.0,6,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-02,14,0.0,14,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-03,12,0.0,12,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-04,13,0.0,13,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-05,15,0.0,15,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-06,13,0.0,13,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-07,17,0.0,17,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-08,12,0.0,12,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-09,12,0.0,12,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-10,13,0.0,13,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-11,17,0.0,17,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00008,2025-12,14,0.0,14,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Free_or_zero,2.87,Short,Low,0
+CR00009,2025-01,10,0.0,10,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-02,18,0.0,18,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-03,12,0.0,12,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-04,10,0.0,10,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-05,11,0.0,11,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-06,17,0.0,17,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-07,17,0.0,17,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-08,15,0.0,15,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-09,11,0.0,11,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-10,12,0.0,12,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-11,6,0.0,6,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00009,2025-12,16,0.0,16,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Free_or_zero,48.19,Very_Long,Excellent,1
+CR00010,2025-01,12,0.0,12,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-02,9,0.0,9,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-03,13,0.0,13,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-04,20,0.0,20,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-05,14,0.0,14,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-06,19,0.0,19,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-07,17,0.0,17,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-08,9,0.0,9,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-09,17,0.0,17,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-10,10,0.0,10,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-11,23,0.0,23,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00010,2025-12,17,0.0,17,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Free_or_zero,15.29,Long,Excellent,0
+CR00011,2025-01,14,4564.28,14,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-02,14,4564.28,14,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-03,9,2934.18,9,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-04,16,5216.32,16,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-05,11,3586.22,11,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-06,11,3586.22,11,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-07,18,5868.36,18,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-08,6,1956.12,6,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-09,12,3912.24,12,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-10,16,5216.32,16,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-11,12,3912.24,12,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00011,2025-12,12,3912.24,12,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Medium,11.31,Long,Average,2
+CR00012,2025-01,20,9758.4,20,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-02,10,4879.2,10,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-03,21,10246.32,21,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-04,15,7318.8,15,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-05,6,2927.52,6,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-06,14,6830.88,14,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-07,18,8782.56,18,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-08,11,5367.12,11,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-09,15,7318.8,15,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-10,20,9758.4,20,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-11,11,5367.12,11,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00012,2025-12,12,5855.04,12,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Medium,36.01,Very_Long,Good,0
+CR00013,2025-01,20,0.0,20,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-02,12,0.0,12,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-03,23,0.0,23,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-04,18,0.0,18,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-05,10,0.0,10,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-06,13,0.0,13,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-07,14,0.0,14,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-08,12,0.0,12,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-09,9,0.0,9,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-10,10,0.0,10,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-11,14,0.0,14,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00013,2025-12,15,0.0,15,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Free_or_zero,15.84,Long,Low,0
+CR00014,2025-01,15,0.0,15,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-02,14,0.0,14,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-03,17,0.0,17,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-04,12,0.0,12,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-05,14,0.0,14,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-06,15,0.0,15,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-07,8,0.0,8,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-08,14,0.0,14,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-09,18,0.0,18,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-10,16,0.0,16,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-11,21,0.0,21,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00014,2025-12,7,0.0,7,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Free_or_zero,22.29,Very_Long,Good,0
+CR00015,2025-01,13,3705.65,13,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-02,11,3135.55,11,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-03,11,3135.55,11,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-04,16,4560.8,16,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-05,14,3990.7000000000003,14,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-06,19,5415.95,19,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-07,13,3705.65,13,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-08,10,2850.5,10,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-09,18,5130.900000000001,18,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-10,13,3705.65,13,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-11,13,3705.65,13,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00015,2025-12,17,4845.85,17,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Medium,34.78,Very_Long,Low,1
+CR00016,2025-01,13,0.0,13,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-02,15,0.0,15,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-03,9,0.0,9,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-04,9,0.0,9,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-05,7,0.0,7,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-06,11,0.0,11,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-07,15,0.0,15,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-08,16,0.0,16,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-09,14,0.0,14,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-10,15,0.0,15,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-11,21,0.0,21,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00016,2025-12,8,0.0,8,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Free_or_zero,42.68,Very_Long,Excellent,2
+CR00017,2025-01,15,0.0,15,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-02,17,0.0,17,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-03,11,0.0,11,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-04,11,0.0,11,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-05,7,0.0,7,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-06,16,0.0,16,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-07,8,0.0,8,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-08,18,0.0,18,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-09,18,0.0,18,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-10,10,0.0,10,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-11,14,0.0,14,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00017,2025-12,13,0.0,13,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Free_or_zero,29.37,Very_Long,Excellent,0
+CR00018,2025-01,12,0.0,12,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-02,8,0.0,8,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-03,12,0.0,12,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-04,17,0.0,17,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-05,15,0.0,15,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-06,17,0.0,17,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-07,13,0.0,13,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-08,16,0.0,16,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-09,13,0.0,13,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-10,15,0.0,15,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-11,14,0.0,14,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00018,2025-12,11,0.0,11,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Free_or_zero,15.44,Long,Average,0
+CR00019,2025-01,15,0.0,15,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-02,9,0.0,9,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-03,15,0.0,15,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-04,13,0.0,13,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-05,20,0.0,20,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-06,20,0.0,20,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-07,15,0.0,15,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-08,12,0.0,12,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-09,14,0.0,14,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-10,13,0.0,13,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-11,16,0.0,16,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00019,2025-12,15,0.0,15,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Free_or_zero,18.0,Long,Average,0
+CR00020,2025-01,13,0.0,13,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-02,10,0.0,10,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-03,13,0.0,13,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-04,8,0.0,8,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-05,11,0.0,11,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-06,20,0.0,20,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-07,9,0.0,9,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-08,14,0.0,14,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-09,15,0.0,15,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-10,13,0.0,13,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-11,16,0.0,16,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00020,2025-12,13,0.0,13,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Free_or_zero,46.25,Very_Long,Excellent,2
+CR00021,2025-01,17,0.0,17,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-02,8,0.0,8,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-03,18,0.0,18,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-04,17,0.0,17,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-05,18,0.0,18,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-06,9,0.0,9,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-07,23,0.0,23,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-08,18,0.0,18,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-09,19,0.0,19,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-10,12,0.0,12,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-11,17,0.0,17,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00021,2025-12,20,0.0,20,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Free_or_zero,1.2,Short,Good,2
+CR00022,2025-01,19,0.0,19,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-02,17,0.0,17,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-03,18,0.0,18,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-04,11,0.0,11,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-05,13,0.0,13,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-06,14,0.0,14,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-07,11,0.0,11,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-08,15,0.0,15,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-09,18,0.0,18,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-10,15,0.0,15,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-11,12,0.0,12,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00022,2025-12,14,0.0,14,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Free_or_zero,32.64,Very_Long,Good,1
+CR00023,2025-01,15,0.0,15,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-02,18,0.0,18,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-03,15,0.0,15,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-04,18,0.0,18,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-05,16,0.0,16,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-06,17,0.0,17,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-07,22,0.0,22,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-08,11,0.0,11,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-09,11,0.0,11,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-10,12,0.0,12,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-11,13,0.0,13,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00023,2025-12,17,0.0,17,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Free_or_zero,9.71,Medium,Good,2
+CR00024,2025-01,9,1059.1200000000001,9,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-02,10,1176.8000000000002,10,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-03,12,1412.16,12,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-04,11,1294.48,11,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-05,14,1647.52,14,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-06,24,2824.32,24,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-07,16,1882.88,16,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-08,8,941.44,8,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-09,17,2000.5600000000002,17,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-10,13,1529.8400000000001,13,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-11,18,2118.2400000000002,18,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00024,2025-12,14,1647.52,14,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Low,48.09,Very_Long,Average,0
+CR00025,2025-01,15,4493.55,15,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-02,16,4793.12,16,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-03,19,5691.83,19,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-04,23,6890.11,23,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-05,24,7189.68,24,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-06,9,2696.13,9,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-07,10,2995.7,10,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-08,15,4493.55,15,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-09,20,5991.4,20,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-10,12,3594.84,12,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-11,13,3894.41,13,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00025,2025-12,16,4793.12,16,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Medium,48.32,Very_Long,Good,1
+CR00026,2025-01,14,0.0,14,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-02,16,0.0,16,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-03,11,0.0,11,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-04,14,0.0,14,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-05,16,0.0,16,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-06,15,0.0,15,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-07,15,0.0,15,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-08,18,0.0,18,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-09,20,0.0,20,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-10,12,0.0,12,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-11,11,0.0,11,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00026,2025-12,10,0.0,10,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Free_or_zero,47.7,Very_Long,Excellent,2
+CR00027,2025-01,13,0.0,13,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-02,12,0.0,12,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-03,8,0.0,8,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-04,10,0.0,10,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-05,16,0.0,16,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-06,13,0.0,13,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-07,14,0.0,14,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-08,18,0.0,18,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-09,10,0.0,10,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-10,10,0.0,10,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-11,18,0.0,18,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00027,2025-12,10,0.0,10,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Free_or_zero,9.3,Medium,Low,0
+CR00028,2025-01,17,13.26,17,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-02,10,7.800000000000001,10,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-03,20,15.600000000000001,20,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-04,16,12.48,16,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-05,15,11.700000000000001,15,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-06,16,12.48,16,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-07,16,12.48,16,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-08,15,11.700000000000001,15,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-09,16,12.48,16,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-10,10,7.800000000000001,10,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-11,9,7.0200000000000005,9,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00028,2025-12,11,8.58,11,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Low,44.96,Very_Long,Good,0
+CR00029,2025-01,14,0.0,14,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-02,9,0.0,9,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-03,11,0.0,11,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-04,15,0.0,15,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-05,15,0.0,15,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-06,16,0.0,16,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-07,9,0.0,9,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-08,13,0.0,13,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-09,21,0.0,21,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-10,14,0.0,14,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-11,8,0.0,8,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00029,2025-12,10,0.0,10,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Free_or_zero,16.33,Long,Low,1
+CR00030,2025-01,12,0.0,12,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-02,9,0.0,9,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-03,12,0.0,12,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-04,13,0.0,13,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-05,12,0.0,12,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-06,15,0.0,15,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-07,10,0.0,10,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-08,16,0.0,16,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-09,20,0.0,20,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-10,12,0.0,12,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-11,14,0.0,14,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00030,2025-12,24,0.0,24,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Free_or_zero,38.49,Very_Long,Low,2
+CR00031,2025-01,10,0.0,10,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-02,12,0.0,12,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-03,9,0.0,9,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-04,10,0.0,10,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-05,13,0.0,13,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-06,17,0.0,17,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-07,18,0.0,18,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-08,14,0.0,14,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-09,15,0.0,15,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-10,17,0.0,17,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-11,13,0.0,13,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00031,2025-12,12,0.0,12,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Free_or_zero,26.52,Very_Long,Low,2
+CR00032,2025-01,12,0.0,12,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-02,10,0.0,10,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-03,13,0.0,13,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-04,19,0.0,19,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-05,11,0.0,11,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-06,15,0.0,15,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-07,15,0.0,15,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-08,15,0.0,15,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-09,10,0.0,10,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-10,16,0.0,16,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-11,12,0.0,12,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00032,2025-12,15,0.0,15,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Free_or_zero,16.74,Long,Average,0
+CR00033,2025-01,12,0.0,12,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-02,17,0.0,17,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-03,12,0.0,12,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-04,17,0.0,17,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-05,17,0.0,17,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-06,16,0.0,16,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-07,14,0.0,14,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-08,17,0.0,17,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-09,13,0.0,13,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-10,7,0.0,7,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-11,14,0.0,14,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00033,2025-12,11,0.0,11,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Free_or_zero,48.25,Very_Long,Good,2
+CR00034,2025-01,12,4731.12,12,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-02,10,3942.6,10,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-03,9,3548.34,9,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-04,13,5125.38,13,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-05,10,3942.6,10,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-06,15,5913.9,15,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-07,9,3548.34,9,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-08,16,6308.16,16,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-09,15,5913.9,15,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-10,5,1971.3,5,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-11,21,8279.46,21,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00034,2025-12,15,5913.9,15,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Medium,47.44,Very_Long,Low,2
+CR00035,2025-01,13,0.0,13,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-02,12,0.0,12,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-03,19,0.0,19,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-04,10,0.0,10,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-05,16,0.0,16,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-06,12,0.0,12,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-07,16,0.0,16,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-08,18,0.0,18,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-09,20,0.0,20,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-10,15,0.0,15,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-11,14,0.0,14,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00035,2025-12,14,0.0,14,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Free_or_zero,42.59,Very_Long,Excellent,1
+CR00036,2025-01,15,0.0,15,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-02,16,0.0,16,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-03,16,0.0,16,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-04,15,0.0,15,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-05,19,0.0,19,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-06,8,0.0,8,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-07,13,0.0,13,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-08,16,0.0,16,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-09,12,0.0,12,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-10,15,0.0,15,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-11,16,0.0,16,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00036,2025-12,16,0.0,16,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Free_or_zero,15.75,Long,Excellent,1
+CR00037,2025-01,15,0.0,15,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-02,19,0.0,19,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-03,9,0.0,9,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-04,15,0.0,15,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-05,13,0.0,13,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-06,15,0.0,15,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-07,13,0.0,13,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-08,12,0.0,12,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-09,12,0.0,12,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-10,11,0.0,11,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-11,12,0.0,12,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00037,2025-12,7,0.0,7,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Free_or_zero,33.93,Very_Long,Good,2
+CR00038,2025-01,15,5139.150000000001,15,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-02,7,2398.27,7,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-03,12,4111.32,12,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-04,19,6509.59,19,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-05,13,4453.93,13,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-06,18,6166.9800000000005,18,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-07,8,2740.88,8,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-08,10,3426.1000000000004,10,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-09,16,5481.76,16,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-10,8,2740.88,8,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-11,17,5824.37,17,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00038,2025-12,15,5139.150000000001,15,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Medium,17.14,Long,Excellent,2
+CR00039,2025-01,7,2426.97,7,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-02,11,3813.81,11,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-03,17,5894.07,17,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-04,12,4160.5199999999995,12,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-05,14,4853.94,14,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-06,9,3120.39,9,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-07,14,4853.94,14,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-08,22,7627.62,22,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-09,18,6240.78,18,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-10,16,5547.36,16,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-11,14,4853.94,14,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00039,2025-12,13,4507.23,13,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Medium,3.42,Short,Low,0
+CR00040,2025-01,17,5575.83,17,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-02,10,3279.9,10,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-03,20,6559.8,20,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-04,11,3607.8900000000003,11,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-05,14,4591.860000000001,14,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-06,16,5247.84,16,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-07,15,4919.85,15,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-08,14,4591.860000000001,14,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-09,9,2951.91,9,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-10,15,4919.85,15,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-11,18,5903.82,18,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00040,2025-12,15,4919.85,15,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Medium,12.13,Long,Low,1
+CR00041,2025-01,14,754.04,14,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-02,9,484.74,9,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-03,11,592.46,11,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-04,14,754.04,14,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-05,17,915.62,17,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-06,19,1023.34,19,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-07,14,754.04,14,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-08,14,754.04,14,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-09,10,538.6,10,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-10,19,1023.34,19,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-11,15,807.9,15,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00041,2025-12,10,538.6,10,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Low,47.08,Very_Long,Average,1
+CR00042,2025-01,15,0.0,15,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-02,18,0.0,18,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-03,11,0.0,11,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-04,17,0.0,17,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-05,18,0.0,18,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-06,9,0.0,9,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-07,20,0.0,20,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-08,20,0.0,20,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-09,18,0.0,18,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-10,10,0.0,10,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-11,11,0.0,11,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00042,2025-12,16,0.0,16,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Free_or_zero,34.83,Very_Long,Excellent,2
+CR00043,2025-01,22,0.0,22,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-02,12,0.0,12,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-03,11,0.0,11,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-04,13,0.0,13,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-05,17,0.0,17,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-06,13,0.0,13,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-07,13,0.0,13,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-08,12,0.0,12,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-09,16,0.0,16,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-10,19,0.0,19,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-11,14,0.0,14,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00043,2025-12,20,0.0,20,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Free_or_zero,31.77,Very_Long,Excellent,1
+CR00044,2025-01,10,1190.4,10,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-02,13,1547.52,13,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-03,14,1666.5600000000002,14,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-04,8,952.32,8,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-05,9,1071.3600000000001,9,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-06,22,2618.88,22,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-07,17,2023.68,17,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-08,18,2142.7200000000003,18,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-09,15,1785.6000000000001,15,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-10,9,1071.3600000000001,9,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-11,13,1547.52,13,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00044,2025-12,13,1547.52,13,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Low,23.41,Very_Long,Average,2
+CR00045,2025-01,14,0.0,14,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-02,13,0.0,13,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-03,16,0.0,16,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-04,18,0.0,18,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-05,9,0.0,9,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-06,16,0.0,16,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-07,18,0.0,18,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-08,12,0.0,12,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-09,15,0.0,15,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-10,15,0.0,15,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-11,14,0.0,14,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00045,2025-12,12,0.0,12,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Free_or_zero,6.36,Medium,Low,0
+CR00046,2025-01,12,2977.2,12,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-02,17,4217.7,17,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-03,13,3225.2999999999997,13,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-04,14,3473.4,14,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-05,14,3473.4,14,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-06,11,2729.1,11,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-07,8,1984.8,8,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-08,12,2977.2,12,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-09,9,2232.9,9,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-10,10,2481.0,10,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-11,14,3473.4,14,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00046,2025-12,6,1488.6,6,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Medium,9.4,Medium,Low,1
+CR00047,2025-01,18,1612.6200000000001,18,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-02,15,1343.8500000000001,15,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-03,17,1523.03,17,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-04,9,806.3100000000001,9,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-05,13,1164.67,13,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-06,14,1254.26,14,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-07,16,1433.44,16,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-08,10,895.9000000000001,10,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-09,10,895.9000000000001,10,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-10,13,1164.67,13,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-11,18,1612.6200000000001,18,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00047,2025-12,13,1164.67,13,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Low,1.55,Short,Average,2
+CR00048,2025-01,13,0.0,13,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-02,19,0.0,19,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-03,19,0.0,19,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-04,13,0.0,13,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-05,16,0.0,16,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-06,15,0.0,15,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-07,14,0.0,14,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-08,22,0.0,22,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-09,12,0.0,12,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-10,8,0.0,8,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-11,13,0.0,13,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00048,2025-12,22,0.0,22,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Free_or_zero,42.7,Very_Long,Good,1
+CR00049,2025-01,22,9141.22,22,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-02,11,4570.61,11,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-03,12,4986.12,12,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-04,10,4155.1,10,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-05,10,4155.1,10,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-06,13,5401.63,13,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-07,15,6232.65,15,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-08,11,4570.61,11,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-09,11,4570.61,11,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-10,15,6232.65,15,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-11,17,7063.67,17,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00049,2025-12,16,6648.16,16,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Medium,28.33,Very_Long,Good,2
+CR00050,2025-01,15,7363.5,15,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-02,19,9327.1,19,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-03,23,11290.699999999999,23,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-04,15,7363.5,15,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-05,10,4909.0,10,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-06,16,7854.4,16,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-07,13,6381.7,13,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-08,8,3927.2,8,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-09,12,5890.799999999999,12,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-10,13,6381.7,13,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-11,17,8345.3,17,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00050,2025-12,13,6381.7,13,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Medium,7.55,Medium,Excellent,1
+CR00051,2025-01,10,378.9,10,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-02,15,568.35,15,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-03,24,909.36,24,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-04,11,416.79,11,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-05,15,568.35,15,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-06,13,492.57,13,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-07,14,530.46,14,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-08,14,530.46,14,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-09,13,492.57,13,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-10,11,416.79,11,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-11,15,568.35,15,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00051,2025-12,16,606.24,16,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Low,24.11,Very_Long,Low,0
+CR00052,2025-01,17,0.0,17,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-02,14,0.0,14,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-03,13,0.0,13,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-04,16,0.0,16,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-05,15,0.0,15,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-06,13,0.0,13,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-07,11,0.0,11,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-08,14,0.0,14,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-09,12,0.0,12,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-10,8,0.0,8,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-11,11,0.0,11,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00052,2025-12,10,0.0,10,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Free_or_zero,40.76,Very_Long,Average,1
+CR00053,2025-01,14,0.0,14,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-02,13,0.0,13,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-03,19,0.0,19,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-04,10,0.0,10,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-05,13,0.0,13,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-06,12,0.0,12,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-07,12,0.0,12,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-08,16,0.0,16,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-09,14,0.0,14,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-10,14,0.0,14,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-11,12,0.0,12,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00053,2025-12,14,0.0,14,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Free_or_zero,40.07,Very_Long,Average,0
+CR00054,2025-01,14,0.0,14,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-02,11,0.0,11,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-03,13,0.0,13,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-04,16,0.0,16,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-05,14,0.0,14,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-06,14,0.0,14,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-07,12,0.0,12,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-08,18,0.0,18,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-09,17,0.0,17,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-10,16,0.0,16,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-11,16,0.0,16,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00054,2025-12,17,0.0,17,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Free_or_zero,48.57,Very_Long,Good,1
+CR00055,2025-01,14,802.48,14,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-02,10,573.2,10,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-03,15,859.8,15,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-04,14,802.48,14,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-05,15,859.8,15,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-06,22,1261.04,22,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-07,10,573.2,10,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-08,14,802.48,14,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-09,18,1031.76,18,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-10,13,745.16,13,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-11,13,745.16,13,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00055,2025-12,20,1146.4,20,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Low,43.95,Very_Long,Excellent,0
+CR00056,2025-01,14,2973.46,14,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-02,8,1699.12,8,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-03,16,3398.24,16,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-04,12,2548.68,12,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-05,13,2761.0699999999997,13,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-06,19,4035.41,19,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-07,14,2973.46,14,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-08,7,1486.73,7,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-09,12,2548.68,12,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-10,11,2336.29,11,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-11,15,3185.85,15,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00056,2025-12,7,1486.73,7,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Medium,22.89,Very_Long,Good,0
+CR00057,2025-01,16,2837.44,16,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-02,9,1596.06,9,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-03,8,1418.72,8,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-04,14,2482.76,14,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-05,14,2482.76,14,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-06,18,3192.12,18,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-07,13,2305.42,13,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-08,12,2128.08,12,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-09,14,2482.76,14,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-10,4,709.36,4,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-11,12,2128.08,12,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00057,2025-12,6,1064.04,6,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Low,49.73,Very_Long,Good,0
+CR00058,2025-01,15,0.0,15,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-02,15,0.0,15,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-03,16,0.0,16,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-04,19,0.0,19,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-05,12,0.0,12,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-06,17,0.0,17,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-07,10,0.0,10,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-08,19,0.0,19,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-09,17,0.0,17,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-10,18,0.0,18,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-11,23,0.0,23,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00058,2025-12,13,0.0,13,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Free_or_zero,1.46,Short,Excellent,1
+CR00059,2025-01,14,0.0,14,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-02,17,0.0,17,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-03,25,0.0,25,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-04,12,0.0,12,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-05,12,0.0,12,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-06,11,0.0,11,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-07,9,0.0,9,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-08,19,0.0,19,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-09,13,0.0,13,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-10,4,0.0,4,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-11,13,0.0,13,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00059,2025-12,12,0.0,12,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Free_or_zero,5.95,Medium,Excellent,2
+CR00060,2025-01,6,0.0,6,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-02,20,0.0,20,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-03,13,0.0,13,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-04,11,0.0,11,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-05,11,0.0,11,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-06,19,0.0,19,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-07,11,0.0,11,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-08,13,0.0,13,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-09,13,0.0,13,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-10,15,0.0,15,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-11,12,0.0,12,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1
+CR00060,2025-12,21,0.0,21,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Free_or_zero,8.95,Medium,Average,1

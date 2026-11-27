@@ -1,0 +1,173 @@
+
+:root {
+    --black: #0C0C14;
+    --plum: #441420;
+    --wine: #642444;
+    --mist: #E4E4EC;
+    --white: #FFFFFF;
+}
+
+.stApp {
+    background: var(--black) !important;
+    color: var(--mist) !important;
+}
+
+[data-testid="stHeader"] {
+    background: var(--black) !important;
+}
+
+.block-container {
+    max-width: 1180px;
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3, h4, p, label, span, div {
+    color: inherit;
+}
+
+.auth-heading {
+    text-align: center;
+    padding: 48px 20px 28px;
+    margin: 0 auto 20px;
+}
+
+.auth-brand {
+    color: var(--white);
+    font-size: 44px;
+    font-weight: 850;
+    letter-spacing: -2px;
+}
+
+.auth-brand span {
+    color: #B98A9F;
+}
+
+.auth-tagline {
+    color: #BCAAB5;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+}
+
+.auth-heading h2 {
+    color: var(--white);
+    font-size: 27px;
+    margin-top: 35px;
+    margin-bottom: 8px;
+}
+
+.auth-heading p {
+    color: var(--mist);
+    opacity: .78;
+}
+
+[data-testid="stTabs"] [role="tablist"] {
+    border-bottom: 1px solid #38232F;
+    gap: 24px;
+}
+
+[data-testid="stTabs"] button[role="tab"] {
+    color: #BCAAB5 !important;
+    font-weight: 600;
+    padding: 14px 20px;
+}
+
+[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    color: var(--white) !important;
+    border-bottom: 3px solid #9B637D !important;
+}
+
+[data-testid="stForm"] {
+    background: linear-gradient(145deg, #17121B, #1D111B) !important;
+    border: 1px solid #49283B !important;
+    border-radius: 18px !important;
+    padding: 26px !important;
+    margin-top: 18px;
+}
+
+[data-testid="stTextInput"] label,
+[data-testid="stSelectbox"] label {
+    color: var(--mist) !important;
+    font-weight: 600;
+}
+
+[data-testid="stTextInput"] input,
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div {
+    background: #211923 !important;
+    color: var(--white) !important;
+    border: 1px solid #513044 !important;
+    border-radius: 9px !important;
+}
+
+[data-testid="stTextInput"] input:focus {
+    border: 1px solid #A77A91 !important;
+    box-shadow: 0 0 0 1px #A77A91 !important;
+}
+
+[data-testid="stTextInput"] input::placeholder {
+    color: #A99AA4 !important;
+}
+
+[data-testid="stFormSubmitButton"] button,
+.stButton > button,
+button[kind="primary"] {
+    background: linear-gradient(100deg, var(--plum), var(--wine)) !important;
+    color: var(--white) !important;
+    border: 1px solid #78435F !important;
+    border-radius: 10px !important;
+    min-height: 46px;
+    font-weight: 700 !important;
+    transition: all .2s ease;
+}
+
+[data-testid="stFormSubmitButton"] button:hover,
+.stButton > button:hover {
+    background: linear-gradient(100deg, var(--wine), #82405F) !important;
+    border-color: #B98A9F !important;
+    transform: translateY(-1px);
+}
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+[data-testid="stSidebar"] {
+    background: #100D16 !important;
+    border-right: 1px solid #392332;
+}
+
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #21151F, #17121B);
+    border: 1px solid #49283B;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #49283B;
+    border-radius: 12px;
+}
+
+hr {
+    border-color: #392332 !important;
+}
+
+footer {
+    visibility: hidden;
+}
+
+@media (max-width: 700px) {
+    .block-container {
+        padding: 1rem;
+    }
+    .auth-heading {
+        padding: 28px 10px 18px;
+    }
+    .auth-brand {
+        font-size: 36px;
+    }
+    [data-testid="stForm"] {
+        padding: 17px !important;
+    }
+}

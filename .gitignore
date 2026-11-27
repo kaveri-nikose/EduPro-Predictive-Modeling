@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Local credentials and Streamlit secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Notebook and editor files
+.ipynb_checkpoints/
+.vscode/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Local databases (may contain user information)
+*.db
+*.sqlite
+*.sqlite3
+
+# Test cache
+.pytest_cache/
+
+# Local backups
+backup_before_final_integration/
+
+# Deployment and source backups
+*.deployment_backup
+*_backup.py
+*_before_*.py
+backup_*/
+
+# Private and raw datasets
+dataset/raw/
+dataset/processed/enriched_transactions.csv
+
+# Local generated archives
+EduPro_Source.zip
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local-only backup and helper files
+app/style_backup.css
+apply_final_integration.py
+test_api_login.py
+
+# Training and test splits (not needed by live app)
+dataset/processed/test_monthly.csv
+dataset/processed/train_monthly.csv
