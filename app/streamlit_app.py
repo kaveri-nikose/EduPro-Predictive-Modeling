@@ -18,7 +18,7 @@ DATA_PATH = ROOT / "dataset/processed/monthly_course_dataset.csv"
 
 st.set_page_config(
     page_title="EduPro Analytics",
-    page_icon="ðŸ“Š",
+    page_icon="\U0001F4CA",
     layout="wide"
 )
 
@@ -397,7 +397,7 @@ with st.sidebar:
 
 if selected_page == "Dashboard Overview":
     # DASHBOARD OVERVIEW
-    st.header("ðŸ“ˆ Dashboard Overview")
+    st.header("\U0001F4C8 Dashboard Overview")
 
     total_courses = filtered_df["CourseID"].nunique()
     total_transactions = int(filtered_df["EnrollmentCount"].sum())
@@ -407,7 +407,7 @@ if selected_page == "Dashboard Overview":
 
     col1.metric("Total Courses", f"{total_courses:,}")
     col2.metric("Total Transactions", f"{total_transactions:,}")
-    col3.metric("Total Revenue", f"â‚¹{total_revenue:,.2f}")
+    col3.metric("Total Revenue", f"\u20B9{total_revenue:,.2f}")
 
     st.divider()
 
@@ -448,7 +448,7 @@ if selected_page == "Dashboard Overview":
 if selected_page == "Course Analytics":
     # CATEGORY ANALYSIS
     st.divider()
-    st.header("ðŸ“š Category Analysis")
+    st.header("\U0001F4DA Category Analysis")
 
     category_data = (
         filtered_df.groupby("CourseCategory", as_index=False)
@@ -486,7 +486,7 @@ if selected_page == "Course Analytics":
     st.dataframe(
         category_data.style.format({
             "EnrollmentCount": "{:,.0f}",
-            "TotalRevenue": "â‚¹{:,.2f}"
+            "TotalRevenue": "\u20B9{:,.2f}"
         }),
         width="stretch",
         hide_index=True
@@ -494,7 +494,7 @@ if selected_page == "Course Analytics":
 
     # COURSE-WISE ANALYTICS
     st.divider()
-    st.header("ðŸ“š Individual Course Analytics")
+    st.header("\U0001F4DA Individual Course Analytics")
 
     if not filtered_df.empty:
 
@@ -517,7 +517,7 @@ if selected_page == "Course Analytics":
         metric1, metric2, metric3 = st.columns(3)
 
         metric1.metric("Total Enrollments", f"{course_enrollments:,}")
-        metric2.metric("Total Revenue", f"â‚¹{course_revenue:,.2f}")
+        metric2.metric("Total Revenue", f"\u20B9{course_revenue:,.2f}")
         metric3.metric("Average Monthly Enrollments", f"{average_enrollment:.1f}")
 
         course_chart = px.line(
@@ -540,7 +540,7 @@ if selected_page == "Course Analytics":
 if selected_page == "Model Evaluation":
     # MODEL PERFORMANCE
     st.divider()
-    st.header("ðŸ¤– Model Performance & Evaluation")
+    st.header("\U0001F916 Model Performance & Evaluation")
 
     model_v1 = pd.read_csv(ROOT / "reports/model_comparison.csv")
     model_v1["Version"] = "V1"
@@ -673,8 +673,8 @@ if selected_page == "Model Evaluation":
         )
 
     with validation_col2:
-        st.metric("Revenue Ridge V2 MAE", "?286.81")
-        st.metric("Revenue Ridge V2 R?", "0.923")
+        st.metric("Revenue Ridge V2 MAE", "\u20B9286.81")
+        st.metric("Revenue Ridge V2 R\u00B2", "0.923")
         st.success(
             "Ridge V2 is the current best revenue model based on "
             "the evaluated test dataset."
@@ -738,7 +738,7 @@ if selected_page == "Model Evaluation":
     st.caption(
         "Feature importance represents relative model importance, "
         "not causal influence. Enrollment model performance should be "
-        "interpreted cautiously because its test R? is negative."
+        "interpreted cautiously because its test R\u00B2 is negative."
     )
 
 
@@ -776,7 +776,7 @@ if selected_page == "Model Evaluation":
     with forecast_col2:
         st.metric(
             "Predicted Revenue",
-            f"?{forecast['PredictedRevenue']:,.2f}"
+            f"\u20B9{forecast['PredictedRevenue']:,.2f}"
         )
 
     st.info(
@@ -787,7 +787,7 @@ if selected_page == "Model Evaluation":
 
 if selected_page == "Course Prediction":
     # COURSE PREDICTION
-    st.header("ðŸŽ¯ Course Prediction")
+    st.header("\U0001F3AF Course Prediction")
 
     prediction_col1, prediction_col2 = st.columns(2)
 
@@ -880,7 +880,7 @@ if selected_page == "Course Prediction":
             with result_col2:
                 st.metric(
                     "Predicted Revenue",
-                    f'â‚¹{result["Predicted Revenue"]:,.2f}'
+                    f'\u20B9{result["Predicted Revenue"]:,.2f}'
                 )
 
             st.subheader("Course Information")
@@ -1071,8 +1071,8 @@ if selected_page == "Revenue Analytics":
     best_month = revenue.loc[revenue["TotalRevenue"].idxmax()] if not revenue.empty else None
 
     a, b, c = st.columns(3)
-    a.metric("Total Revenue", f"?{total_revenue:,.2f}")
-    b.metric("Average Monthly Revenue", f"?{avg_revenue:,.2f}")
+    a.metric("Total Revenue", f"\u20B9{total_revenue:,.2f}")
+    b.metric("Average Monthly Revenue", f"\u20B9{avg_revenue:,.2f}")
     c.metric(
         "Highest Revenue Month",
         best_month["Month"].strftime("%b %Y") if best_month is not None else "N/A"
