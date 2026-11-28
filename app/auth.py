@@ -1,3 +1,4 @@
+
 import hashlib
 import hmac
 import re
@@ -37,7 +38,6 @@ def hash_password(password, salt=None):
     return hashed, salt.hex()
 
 
-
 def create_api_session(username, password):
     """Create an API access token after successful database login."""
     import requests
@@ -55,7 +55,9 @@ def create_api_session(username, password):
         return True
     except (requests.RequestException, KeyError):
         st.session_state.pop("api_access_token", None)
-        st.session_state["api_session_error"] = "API login unavailable. Start the backend and sign in again."
+        st.session_state["api_session_error"] = (
+            "API login unavailable. Start the backend and sign in again."
+        )
         return False
 
 
@@ -63,7 +65,8 @@ def verify_login(username, password):
     username = username.strip()
     conn = get_connection()
     account = conn.execute(
-        "SELECT username, password_hash, salt, role FROM users WHERE username = ? COLLATE NOCASE",
+        """SELECT username, password_hash, salt, role
+           FROM users WHERE username = ? COLLATE NOCASE""",
         (username,)
     ).fetchone()
     conn.close()
@@ -77,7 +80,7 @@ def verify_login(username, password):
             create_api_session(account[0], password)
             return True
 
-    # Support the original demo accounts stored in Streamlit secrets.
+    # Support original demo accounts stored in Streamlit secrets.
     try:
         users = st.secrets.get("users", {})
     except st.errors.StreamlitSecretNotFoundError:
@@ -85,7 +88,9 @@ def verify_login(username, password):
 
     legacy = users.get(username)
     if legacy:
-        actual, _ = hash_password(password, bytes.fromhex(legacy["salt"]))
+        actual, _ = hash_password(
+            password, bytes.fromhex(legacy["salt"])
+        )
         if hmac.compare_digest(actual, legacy["password_hash"]):
             st.session_state["authenticated"] = True
             st.session_state["username"] = username
@@ -95,29 +100,28 @@ def verify_login(username, password):
     return False
 
 
-def register_user(name, email, username, password, confirm, role, invite_code):
-    name, email, username = name.strip(), email.strip().lower(), username.strip()
+def register_user(name, email, username, password, confirm, role):
+    name = name.strip()
+    email = email.strip().lower()
+    username = username.strip()
 
     if not all([name, email, username, password, confirm]):
         return False, "Please fill in all required fields."
+
     if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", email):
         return False, "Please enter a valid email address."
+
     if len(username) < 3:
         return False, "Username must contain at least 3 characters."
+
     if len(password) < 8:
         return False, "Password must contain at least 8 characters."
+
     if password != confirm:
         return False, "Passwords do not match."
 
-    if role == "Admin":
-        try:
-            expected = st.secrets.get("auth", {}).get("admin_invite_code", "")
-        except st.errors.StreamlitSecretNotFoundError:
-            expected = ""
-
-        expected = expected or os.getenv("EDUPRO_ADMIN_INVITE_CODE", "")
-        if not expected or not hmac.compare_digest(invite_code, expected):
-            return False, "Invalid Admin invitation code."
+    if role not in ["Student", "Admin"]:
+        return False, "Invalid account role."
 
     password_hash, salt = hash_password(password)
 
@@ -131,8 +135,10 @@ def register_user(name, email, username, password, confirm, role, invite_code):
         )
         conn.commit()
         return True, "Registration successful! Please sign in."
+
     except sqlite3.IntegrityError:
         return False, "Email or username is already registered."
+
     finally:
         conn.close()
 
@@ -151,9 +157,16 @@ def render_login():
 
     with login_tab:
         with st.form("edupro_login"):
-            username = st.text_input("Username", placeholder="Enter your username")
-            password = st.text_input("Password", type="password", placeholder="Enter your password")
-            submitted = st.form_submit_button("Sign In", type="primary", use_container_width=True)
+            username = st.text_input(
+                "Username", placeholder="Enter your username"
+            )
+            password = st.text_input(
+                "Password", type="password",
+                placeholder="Enter your password"
+            )
+            submitted = st.form_submit_button(
+                "Sign In", type="primary", use_container_width=True
+            )
 
         if submitted:
             if verify_login(username, password):
@@ -163,22 +176,39 @@ def render_login():
 
     with register_tab:
         with st.form("edupro_register"):
-            full_name = st.text_input("Full Name", placeholder="Your full name")
-            email = st.text_input("Email Address", placeholder="you@example.com")
-            new_username = st.text_input("Choose Username", placeholder="Create a username")
-            new_password = st.text_input("Create Password", type="password", placeholder="Minimum 8 characters")
-            confirm_password = st.text_input("Confirm Password", type="password")
+            full_name = st.text_input(
+                "Full Name", placeholder="Your full name"
+            )
+            email = st.text_input(
+                "Email Address", placeholder="you@example.com"
+            )
+            new_username = st.text_input(
+                "Choose Username", placeholder="Create a username"
+            )
+            new_password = st.text_input(
+                "Create Password", type="password",
+                placeholder="Minimum 8 characters"
+            )
+            confirm_password = st.text_input(
+                "Confirm Password", type="password"
+            )
             role = st.selectbox("Register As", ["Student", "Admin"])
-            invite_code = ""
-            if role == "Admin":
-                invite_code = st.text_input("Admin Invitation Code", type="password")
-            registered = st.form_submit_button("Create Account", type="primary", use_container_width=True)
+
+            registered = st.form_submit_button(
+                "Create Account", type="primary",
+                use_container_width=True
+            )
 
         if registered:
             success, message = register_user(
-                full_name, email, new_username, new_password,
-                confirm_password, role, invite_code
+                full_name,
+                email,
+                new_username,
+                new_password,
+                confirm_password,
+                role
             )
+
             if success:
                 st.success(message)
             else:
@@ -191,6 +221,7 @@ def logout():
     import requests
 
     token = st.session_state.get("api_access_token")
+
     if token:
         try:
             requests.post(
@@ -206,4 +237,5 @@ def logout():
         "api_access_token", "api_session_error"
     ]:
         st.session_state.pop(key, None)
+
     st.rerun()
