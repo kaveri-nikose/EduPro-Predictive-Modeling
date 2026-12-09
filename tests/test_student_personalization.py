@@ -52,3 +52,18 @@ def test_recommender_excludes_already_enrolled_courses():
     assert "C1" not in set(result["CourseID"])
     assert not result.empty
     assert result["RelevanceScore"].between(0, 1).all()
+
+
+def test_loader_accepts_separate_csv_files(tmp_path):
+    from student_personalization.data_pipeline import load_workbook
+
+    users, courses, transactions = sample_data()
+    users.to_csv(tmp_path / "Users.csv", index=False)
+    courses.to_csv(tmp_path / "Courses.csv", index=False)
+    transactions.to_csv(tmp_path / "Transactions.csv", index=False)
+
+    loaded_users, loaded_courses, loaded_transactions = load_workbook(tmp_path)
+
+    assert len(loaded_users) == 3
+    assert len(loaded_courses) == 3
+    assert len(loaded_transactions) == 2
