@@ -4,11 +4,7 @@ This is an **add-on module** to the existing EduPro predictive analytics reposit
 
 ## Dataset
 
-Place the original workbook at:
-
-`dataset/raw/EduPro Online Platform.xlsx`
-
-Expected sheets: `Users`, `Courses`, and `Transactions`. The `Teachers` sheet is optional and is not used to create learner segments. Keep the raw workbook local; `dataset/raw/` is ignored by Git because the Users sheet may contain personal information such as email addresses.
+Use either the original Excel workbook at `dataset/raw/EduPro Online Platform.xlsx` (with `Users`, `Courses`, and `Transactions` sheets), or place three separate files in `dataset/raw/`: `Users.csv`, `Courses.csv`, and `Transactions.csv`. The `Teachers` sheet/file is optional and is not used to create learner segments. Keep raw data local; `dataset/raw/` is ignored by Git because the Users data may contain personal information such as email addresses.
 
 Expected core columns:
 - Users: `UserID`, `Age`, `Gender`
