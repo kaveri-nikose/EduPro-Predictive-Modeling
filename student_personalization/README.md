@@ -23,7 +23,7 @@ From the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
-python -m pip install openpyxl
+python -m pip install openpyxl  # only required for Excel workbook input
 streamlit run student_personalization/app.py
 ```
 
