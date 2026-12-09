@@ -14,27 +14,47 @@ REQUIRED_COLUMNS = {
 
 
 def load_workbook(path=DEFAULT_WORKBOOK):
-    """Read required workbook sheets without modifying the source workbook."""
+    """Load required sheets from an Excel workbook or three separate CSV files.
+
+    For CSV input, pass the folder containing Users.csv, Courses.csv and
+    Transactions.csv. The original files are only read, never modified.
+    """
     path = Path(path)
-    if not path.exists():
-        raise FileNotFoundError(
-            f"Dataset workbook not found: {path}. Place the workbook at "
-            "dataset/raw/EduPro Online Platform.xlsx or provide its path."
-        )
 
-    book = pd.ExcelFile(path)
-    missing_sheets = set(REQUIRED_COLUMNS) - set(book.sheet_names)
-    if missing_sheets:
-        raise ValueError(f"Workbook is missing sheets: {sorted(missing_sheets)}")
+    if path.is_dir():
+        folder = path
+        csv_files = {name: folder / f"{name}.csv" for name in REQUIRED_COLUMNS}
+        missing = [str(file) for file in csv_files.values() if not file.is_file()]
+        if missing:
+            raise FileNotFoundError(
+                "CSV dataset folder is missing required files: " + ", ".join(missing)
+            )
+        data = {name: pd.read_csv(file) for name, file in csv_files.items()}
+    elif path.is_file() and path.suffix.lower() in {".xlsx", ".xls"}:
+        book = pd.ExcelFile(path)
+        missing_sheets = set(REQUIRED_COLUMNS) - set(book.sheet_names)
+        if missing_sheets:
+            raise ValueError(f"Workbook is missing sheets: {sorted(missing_sheets)}")
+        data = {name: pd.read_excel(path, sheet_name=name) for name in REQUIRED_COLUMNS}
+    else:
+        # If the default workbook is absent, accept the standard CSV trio beside it.
+        folder = path.parent
+        csv_files = {name: folder / f"{name}.csv" for name in REQUIRED_COLUMNS}
+        if all(file.is_file() for file in csv_files.values()):
+            data = {name: pd.read_csv(file) for name, file in csv_files.items()}
+        else:
+            raise FileNotFoundError(
+                f"Dataset not found: {path}. Provide an Excel workbook with Users, "
+                "Courses and Transactions sheets, or a folder containing "
+                "Users.csv, Courses.csv and Transactions.csv."
+            )
 
-    data = {name: pd.read_excel(path, sheet_name=name) for name in REQUIRED_COLUMNS}
     for sheet, required in REQUIRED_COLUMNS.items():
         missing = required - set(data[sheet].columns)
         if missing:
-            raise ValueError(f"{sheet} sheet is missing columns: {sorted(missing)}")
+            raise ValueError(f"{sheet} data is missing columns: {sorted(missing)}")
 
     return data["Users"], data["Courses"], data["Transactions"]
-
 
 def build_learner_profiles(users, courses, transactions):
     """Create one behavioural feature row per UserID; exclude names/emails."""
